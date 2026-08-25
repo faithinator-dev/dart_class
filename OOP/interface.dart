@@ -22,6 +22,7 @@ class Courier extends Notification {}*/
 // The solution? Interface.
 // Example 1.
 // creates the contract that the concrete classes MUST implement
+
 abstract class Notification {
   void notify();
 }
@@ -103,7 +104,7 @@ abstract class Validatable {
 }
 
 // Concrete class
-// One class implementing multiple interfaces 
+// One class implementing multiple interfaces
 class PlatformUser implements Printable, Serializable, Validatable {
   String username;
   String email;
@@ -144,7 +145,7 @@ class PlatformUser implements Printable, Serializable, Validatable {
   }
 }
 
-// Interface polymorphism 
+// Interface polymorphism
 void printAll(List<Printable> items) {
   for (final item in items) {
     item.printInfo();
@@ -206,5 +207,5 @@ void main() {
 
   Product product = Product('Laptop', 150000);
 
-  printAll([user, product]); 
+  printAll([user, product]);
 }
