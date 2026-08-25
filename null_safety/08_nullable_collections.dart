@@ -16,4 +16,8 @@ void main() {
   print(
     listOfMaybeElements[1]?.toUpperCase() ?? 'Missing element',
   ); // safe access needed on the element
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> d6fa34f38cee25fece241857d03c594d29b7a593
